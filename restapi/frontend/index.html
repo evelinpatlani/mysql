@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Plantas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Lista de Plantas</h1>
+    
+
+    <h2>Agregar Planta</h2>
+    <form id="formPlanta">
+      <input type="text" id="nombre_comun" placeholder="Nombre común" required>
+      <input type="text" id="nombre_cientifico" placeholder="Nombre científico" required>
+      <textarea id="descripcion" placeholder="Descripción"></textarea>
+      <button type="submit">Guardar</button>
+
+
+    </form>
+    <h2>Plantas registradas</h2>
+    <ul id="lista-plantas"></ul>
+  </div>
+
+  <script src="callrestapi.js"></script>
+
+</body>
+</html>
